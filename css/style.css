@@ -1,0 +1,551 @@
+/* ======================
+   共通スタイル
+   ====================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif;
+    background-color: #e8f5e9; 
+    margin: 0;
+    color: #2d3436;
+}
+
+/* ======================
+   ヘッダー
+   ====================== */
+.header {
+    background:#1b4d3e;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+
+
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nav-link {
+    color: #e0efe0;
+    text-decoration: none;
+    font-size: 0.9rem;
+    border: 1px solid #e0efe0;
+    padding: 5px 12px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+
+.nav-link:hover {
+    background: #e0efe0;
+    color: #1b4d3e;
+}
+
+/* ======================
+   メインコンテンツ共通
+   ====================== */
+.main-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.form-card, .content-card {
+    background:#ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(27, 77, 62, 0.1);
+    border-top: 5px solid #27ae60; /* アクセントの緑ライン */
+}
+
+.page-title, .form-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.page-subtitle, .form-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+/* ======================
+   フォーム（index.php用）
+   ====================== */
+.main-container.form-page {
+    max-width: 600px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1b4d3e; 
+}
+
+
+.form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #555;
+    font-size: 1rem;
+}
+
+.form-input, .form-textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #e1e5e9;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.form-input:focus, .form-textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    transform: translateY(-2px);
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 120px;
+    font-family: inherit;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg,  #e8a806);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+/* ======================
+   データ表示（select.php用）
+   ====================== */
+.data-container {
+   background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.data-container:not(:empty) {
+    border: 2px solid #e1e5e9;
+    background: white;
+}
+
+/* データアイテムのスタイル（PHP側で使用） */
+.data-item {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    border-left: 4px solid #667eea;
+    transition: all 0.3s ease;
+}
+
+.data-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.data-date {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.data-name {
+    font-weight: bold;
+    color: #333;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.data-content {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+}
+
+.data-email {
+    color: #48ea66;
+    font-size: 0.9rem;
+}
+
+/* 空状態 */
+.empty-state {
+    text-align: center;
+    color: #666;
+    font-size: 1.1rem;
+    padding: 3rem 1rem;
+}
+
+.empty-icon {
+    font-size: 4rem;
+    color: #ccc;
+    margin-bottom: 1rem;
+}
+
+/* ======================
+   装飾要素
+   ====================== */
+.decoration {
+    position: fixed;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    z-index: -1;
+}
+
+.decoration:nth-child(1) {
+    top: 10%;
+    left: 10%;
+    animation: float 6s ease-in-out infinite;
+}
+
+.decoration:nth-child(2) {
+    top: 60%;
+    right: 10%;
+    animation: float 8s ease-in-out infinite reverse;
+}
+
+/* ======================
+   アニメーション
+   ====================== */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% { 
+        transform: translateY(0px); 
+    }
+    50% { 
+        transform: translateY(-20px); 
+    }
+}
+
+/* ======================
+   レスポンシブデザイン
+   ====================== */
+@media (max-width: 768px) {
+    .main-container {
+        padding: 0 1rem;
+        margin: 1rem auto;
+    }
+    
+    .form-card, .content-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .nav-container {
+        padding: 0 1rem;
+    }
+    
+    .page-title, .form-title {
+        font-size: 1.5rem;
+    }
+
+    .data-container {
+        padding: 1rem;
+    }
+}
+
+
+    .styled-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 25px 0;
+        font-size: 0.9em;
+        border-radius: 8px 8px 0 0;
+        overflow: hidden;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    }
+    .styled-table thead tr {
+        background-color: #2c3e50; 
+        color: #ffffff;
+        text-align: left;
+    }
+    .styled-table th, .styled-table td {
+        padding: 12px 15px;
+    }
+    .styled-table tbody tr {
+        border-bottom: 1px solid #dddddd;
+    }
+    .styled-table tbody tr:nth-of-type(even) {
+        background-color: #f3f3f3; /* 1行おきに色をつける */
+    }
+    .styled-table tbody tr:last-of-type {
+        border-bottom: 2px solid #2c3e50;
+    }
+    .score-cell {
+        font-weight: bold;
+        color: #e67e22; /* スコアを少し強調 */
+    }
+    /* スマホなどで横長になった時の対策 */
+    .data-container {
+        overflow-x: auto;
+    }
+
+    /* =============================================
+   detail.php (編集画面) 用のスタイル
+   ============================================= */
+
+/* ここに先ほどのCSSの内容を貼り付ける */
+/* css/detail.css */
+body {
+    font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    color: #333;
+}
+
+.header {
+    background: #2c3e50;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.back-link {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.form-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dcdde1;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    background-color: #f9f9f9;
+}
+
+input:focus, textarea:focus, select:focus {
+   outline: none;
+    border-color: #27ae60; 
+    background-color: white;
+    box-shadow: 0 0 5px rgba(39, 174, 96, 0.2);
+}
+
+textarea {
+    height: 100px;
+}
+
+.btn-submit {
+    background: linear-gradient(135deg, #27ae60 0%, #1e8449 100%);
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 10px;
+    transition: 0.3s;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+}
+
+.submit-btn:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(39, 174, 96, 0.3);
+}
+
+.btn-submit:active {
+    transform: translateY(0);
+}
+
+.styled-table th {
+    background-color: #1b4d3e;
+    color: white;
+}
+
+
+a.button, .button {
+    display: inline-block;
+    background: #007bff;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+
+a.button:hover, .button:hover {
+    background: #0056b3;
+}
+
+a.button.danger {
+    background: #dc3545;
+}
+
+a.button.danger:hover {
+    background: #c82333;
+}
+
+
+
+
+
+
+
+.navbar-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+.navbar-nav li {
+    display: inline;
+    margin-left: 10px;
+}
+
+.navbar-nav a.button, header .navbar-nav .button {
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.navbar-nav a.button-login, header .navbar-nav .button-login {
+    background-color: #007bff;
+    color: white;
+    border: 1px solid #007bff;
+}
+
+.navbar-nav a.button-login:hover, header .navbar-nav .button-login:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.navbar-nav a.button-logout, header .navbar-nav .button-logout {
+    background-color: transparent;
+    color: #007bff;
+    border: 1px solid #007bff;
+}
+
+.navbar-nav a.button-logout:hover, header .navbar-nav .button-logout:hover {
+    background-color: #007bff;
+    color: white;
+}
