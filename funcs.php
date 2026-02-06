@@ -10,28 +10,28 @@ function h($str)
 
 function db_conn(){
     //⭐️ローカル環境
-    // try {
-    //      $db_name = 'gs_db_kadai_04';   //データベース名
-    //      $db_id   = 'root';             //アカウント名
-    //      $db_pw   = '';                 //パスワード（XAMPは空欄）
-    //      $db_host = 'localhost';        //DBホスト
-    //      $pdo = new PDO('mysql:dbname=' . $db_name . ';charset=utf8;host=' . $db_host, $db_id, $db_pw);
-    //      return $pdo;  //returnで呼び出し元に$pdoを返す
-    // } catch (PDOException $e) {
-    //     exit('DB Connection Error:' . $e->getMessage());
-    // }
-
-    // //⭐️本番環境
     try {
-         $db_name = 'gs-snowboar58_golf_round_04';       //（入力）データベース名
-         $db_id   = 'gs-snowboar58_golf_round_04';      //（入力）ユーザー名(さくらサーバはDB名と同一)
-         $db_pw   = '_qwerty2020';      //（入力）パスワード
-         $db_host = 'mysql3112.db.sakura.ne.jp';      //（入力）サーバー名 mysqlXXXX.db.sakura.ne.jp'
+         $db_name = 'gs_db_kadai_04';   //データベース名
+         $db_id   = 'root';             //アカウント名
+         $db_pw   = '';                 //パスワード（XAMPは空欄）
+         $db_host = 'localhost';        //DBホスト
          $pdo = new PDO('mysql:dbname=' . $db_name . ';charset=utf8;host=' . $db_host, $db_id, $db_pw);
-         return $pdo;
-        } catch (PDOException $e) {
+         return $pdo;  //returnで呼び出し元に$pdoを返す
+    } catch (PDOException $e) {
         exit('DB Connection Error:' . $e->getMessage());
     }
+
+    // //⭐️本番環境
+    // try {
+    //      $db_name = '';       //（入力）データベース名
+    //      $db_id   = '';      //（入力）ユーザー名(さくらサーバはDB名と同一)
+    //      $db_pw   = '';      //（入力）パスワード
+    //      $db_host = '';      //（入力）サーバー名 mysqlXXXX.db.sakura.ne.jp'
+    //      $pdo = new PDO('mysql:dbname=' . $db_name . ';charset=utf8;host=' . $db_host, $db_id, $db_pw);
+    //      return $pdo;
+    //     } catch (PDOException $e) {
+    //     exit('DB Connection Error:' . $e->getMessage());
+    // }
 
 }
 
